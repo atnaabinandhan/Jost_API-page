@@ -1,0 +1,46 @@
+{
+  "id": "7256b2dd-8018-441c-8b3b-626e34a97c5c",
+  "name": "Jost_API Page",
+  "publisher": "AtnaTechnologies",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+{
+  "id": "db643212-b7fb-4dd4-b5a8-cb44ac714461",
+  "name": "India GST",
+  "publisher": "Microsoft",
+  "version": "25.0.23364.25445"
+},
+{
+  "id": "81f4f5a1-078c-485f-9dc8-88bbc4223c22",
+  "name": "CSCS ERP Flavour",
+  "publisher": "CSCS",
+  "version": "1.0.3.587"
+}
+
+],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "25.0.0.0",
+  "idRanges": [
+    {
+      "from": 50531,
+      "to": 50550
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
